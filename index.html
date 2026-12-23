@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>keyanimal · Support</title><style>*{box-sizing:border-box}
+body{margin:0 auto;max-width:780px;padding:24px 6% 64px;color:#141416;background:#FAFAFB;font:16.5px/1.7 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",system-ui,sans-serif}
+header,nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #E6E6EC;padding-bottom:18px}
+.brand{font-weight:900;font-size:24px;letter-spacing:-0.03em;color:#141416;text-decoration:none}
+.brand span{color:#64646C;font-weight:600;font-size:15px;margin-left:6px}
+main{margin-top:34px}
+h1{font-size:clamp(28px,5vw,40px);letter-spacing:-0.03em;line-height:1.2;margin:0 0 8px}
+h2{font-size:19.5px;margin:28px 0 8px;letter-spacing:-0.01em}
+p,li{margin:.55em 0;color:#2C2C32}
+ol{padding-inline-start:22px}
+a{color:#141416;font-weight:600;text-underline-offset:4px}
+aside{margin:32px 0;padding:18px 22px;border:1px solid #E6E6EC;background:#FFFFFF;border-radius:20px;overflow-wrap:anywhere}
+small{color:#64646C;display:block;margin-bottom:18px}
+select{color:#141416;background:#FFFFFF;border:1px solid #DCDCE4;font:inherit;font-size:14.5px;border-radius:20px;padding:7px 14px}
+nav{margin-top:26px;padding-top:16px;border-top:1px solid #E6E6EC;font-size:14.5px}</style><body><header><a class="brand" href="index.html">keyanimal<span>键盘小动物</span></a><select aria-label="Language"><option value="zh-Hans">简体中文</option><option value="en">English</option></select></header><main><article lang="zh-Hans" dir="ltr">
+<h1>使用指南与支持</h1>
+<small>键盘小动物 · keyanimal · Shanghai Sakuraft Technology Co., Ltd · 2026-12-23</small>
+<h2>3 步启用「键盘小动物」</h2><ol><li>打开 iPhone「设置 → 通用 → 键盘 → 键盘」。</li><li>轻点「添加新键盘…」，在第三方键盘中选择「keyanimal（键盘小动物）」。</li><li>在微信、备忘录等任意输入框中，长按左下角地球键切换到「keyanimal」即可使用。</li></ol>
+<h2>开启 33 只动物专属物理拟音</h2><p>如需在系统键盘中听到小火龙真实火焰声、霸王龙枪击声与动物专属按键音，请前往「设置 → 通用 → 键盘 → 键盘 → keyanimal」开启「允许完全访问」，并确认手机未开启静音或音量正常。不开启该权限仍可完整离线打字与观看全部动物动画。</p>
+<h2>关于 Pro 永久买断与恢复购买</h2><p>小黑、三花、柴犬与全部 8 套极简皮肤永久免费；KeyAnimal Pro 永久版为一次买断，永久解锁全部 33 只手绘动物及后续更新，无任何自动续费。更换设备或重装后，只需使用购买时的同一 Apple 账户打开 App，在 Pro 页面右上角点击「恢复购买」即可免费恢复。</p>
+<aside><h2>联系支持</h2><p>如遇任何问题或建议，欢迎发送邮件联系我们（请勿发送密码、验证码或聊天隐私内容）：</p><p><a href="mailto:market@sakuraft.com">market@sakuraft.com</a></p></aside>
+<nav><a href="privacy.html#zh-Hans">隐私政策</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a></nav>
+</article><article lang="en" dir="ltr">
+<h1>Support &amp; Setup Guide</h1>
+<small>keyanimal · Shanghai Sakuraft Technology Co., Ltd · 2026-12-23</small>
+<h2>Enable keyanimal in 3 Steps</h2><ol><li>Open iOS Settings → General → Keyboard → Keyboards.</li><li>Tap Add New Keyboard… and select keyanimal under Third-Party Keyboards.</li><li>In any app (Messages, Notes, etc.), press and hold the Globe key and choose keyanimal.</li></ol>
+<h2>Bespoke Animal Key Sounds</h2><p>Typing and all 33 animal animations work 100% offline without Full Access. To hear custom animal foley sounds (real Fire Dragon crackling flames, T-Rex pistol/rifle/Gatling, Elephant trunk, Chameleon tongue, etc.) in the system keyboard, enable Allow Full Access under Settings → General → Keyboard → Keyboards → keyanimal.</p>
+<h2>KeyAnimal Pro Lifetime &amp; Restore Purchases</h2><p>Soot, Calico, Shiba Inu, and all 8 keyboard skins are free. KeyAnimal Pro Lifetime is a one-time buyout unlocking all 33 hand-drawn pets and future updates forever—no subscription. To restore on a new device, sign in with the same Apple Account and tap Restore at the top-right of the Pro screen.</p>
+<aside><h2>Contact Support</h2><p>Need help or have feedback? Email us anytime (please do not include passwords or verification codes):</p><p><a href="mailto:market@sakuraft.com">market@sakuraft.com</a></p></aside>
+<nav><a href="privacy.html#en">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a></nav>
+</article></main><script>function show(){
+  const s=document.querySelector("select");
+  const langs=[...s.options].map(o=>o.value);
+  const list=[location.hash.slice(1),...navigator.languages,"en"];
+  let code="en";
+  for(const raw of list){
+    if(!raw)continue;
+    const base=raw.split("-")[0];
+    const alt=base==="zh"?"zh-Hans":base;
+    if(langs.includes(raw)){code=raw;break;}
+    if(langs.includes(alt)){code=alt;break;}
+  }
+  for(const a of document.querySelectorAll("article")) a.hidden=(a.lang!==code);
+  s.value=code;
+  const active=document.querySelector("article:not([hidden])");
+  document.documentElement.lang=code;
+  document.documentElement.dir=active?active.dir:"ltr";
+  if(active) document.title="keyanimal · "+active.querySelector("h1").textContent;
+}
+window.onhashchange=show;
+document.querySelector("select").onchange=e=>{location.hash=e.target.value};
+show();</script></body></html>
